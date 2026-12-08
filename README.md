@@ -7,6 +7,7 @@ I work at the intersection of **wholesale power markets, demand response and ene
 **SKP Tennis, Founder (2024–2026).** I built a coaching business to 50 clients and handled the pricing, marketing and finances myself.
 
 ### Projects
+**[When grid forecasts miss](https://github.com/pesinsean/grid-forecast-misses) (Duke ENV 514, Done).** Why the seven U.S. ISOs' day-ahead load forecasts miss badly, using EIA-930 and weather data from 2019 to 2024. A random forest flags large-miss days 1.74 times better than chance, and SHAP shows recent forecast accuracy, cloud cover and rain as the main drivers. Python package with tests and CI.
 **Agrivoltaic repurposing of coal mines in India (Duke master's project, in progress).** I'm building an Excel financial model for Coal India Limited, which plans to close 147 mines. It compares the NPV, LCOE and payback of agrivoltaics with conventional closure.
 **Energy systems analysis and modeling.** Excel and Python models of large energy projects using LCOE, life-cycle assessment and NPV, plus Monte Carlo simulation and linear programming with shadow prices.
 **Earlier research.** A 30-page study of lithium-ion battery advances, and a venture assessment of a Duke plastic-degrading technology startup.
