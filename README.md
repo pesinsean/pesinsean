@@ -22,8 +22,6 @@ I work at the intersection of **wholesale power markets, demand response and ene
 
 **[Old Line Solar](https://github.com/pesinsean/old-line-solar).** A 30-year cash flow model comparing two solar sites in Maryland, matched to the Excel models from a team course project. [Interactive page](https://pesinsean.github.io/old-line-solar/)
 
-**[Coal mine to solar](https://github.com/pesinsean/mine-solar-dashboard).** An interactive version of my master's project team's financial model for solar and agrivoltaics on closed coal mine land in India. In progress. [Interactive page](https://pesinsean.github.io/mine-solar-dashboard/)
-
 **[Soybean yield test](https://github.com/pesinsean/soybean-yield-test).** A machine learning model that looks good on random test data, then does no better than a simple average on a year it has not seen. [Interactive page](https://pesinsean.github.io/soybean-yield-test/)
 
 **[Compost rules in North Carolina](https://github.com/pesinsean/compost-rules-nc).** Works out whether a food composting site needs a state permit. [Interactive page](https://pesinsean.github.io/compost-rules-nc/)
