@@ -6,8 +6,6 @@ I work at the intersection of **wholesale power markets, demand response and ene
 
 **Voltus, Dispatch Operations Intern (Jun–Aug 2026).** I ran 21 live demand response dispatches across 6 North American wholesale markets (SPP, NYISO, PJM, MISO, ERCOT, AESO), delivering a combined 2,524 MW of load reduction. I monitored DER performance in real time and diagnosed curtailment shortfalls. I also built two AI tools: one generates client briefings from CRM data, and one streamlined post-event diagnosis of 52 ISO-NE and NYISO dispatch cases.
 
-**SKP Tennis, Founder (2024–2026).** I built a coaching business to 50 clients and handled the pricing, marketing and finances myself.
-
 ### Projects
 
 **[When grid forecasts miss](https://github.com/pesinsean/grid-forecast-misses).** Can weather and recent accuracy flag the days when U.S. grid operators' day-ahead load forecasts miss badly? A random forest does it 1.74 times better than chance on 2024 data. Python package with tests and CI.
