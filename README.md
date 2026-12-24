@@ -3,20 +3,49 @@
 I work at the intersection of **wholesale power markets, demand response and energy finance**: how flexible load and distributed energy resources earn revenue, keep the grid reliable and pencil out as investments.
 
 ### Experience
+
 **Voltus, Dispatch Operations Intern (Jun–Aug 2026).** I ran 21 live demand response dispatches across 6 North American wholesale markets (SPP, NYISO, PJM, MISO, ERCOT, AESO), delivering a combined 2,524 MW of load reduction. I monitored DER performance in real time and diagnosed curtailment shortfalls. I also built two AI tools: one generates client briefings from CRM data, and one streamlined post-event diagnosis of 52 ISO-NE and NYISO dispatch cases.
+
 **SKP Tennis, Founder (2024–2026).** I built a coaching business to 50 clients and handled the pricing, marketing and finances myself.
 
 ### Projects
+
+**[When grid forecasts miss](https://github.com/pesinsean/grid-forecast-misses).** Can weather and recent accuracy flag the days when U.S. grid operators' day-ahead load forecasts miss badly? A random forest does it 1.74 times better than chance on 2024 data. Python package with tests and CI.
+
+**[Five peak hours](https://github.com/pesinsean/pjm-peaks).** When PJM's five peak hours fall, and what cutting load in them is worth: about $122,000 per MW for summer 2026. [Interactive page](https://pesinsean.github.io/pjm-peaks/)
+
+**[Solar at the peak hour](https://github.com/pesinsean/peak-solar).** West-facing panels make 24% less power over a year than south-facing ones, but 84% more between 5 and 6 pm in summer. [Interactive page](https://pesinsean.github.io/peak-solar/)
+
+**[Power plant costs](https://github.com/pesinsean/power-plant-costs).** Levelized cost of old coal, new gas, new wind and new solar, checked against figures EIA published. [Interactive page](https://pesinsean.github.io/power-plant-costs/)
+
+**[School microgrid](https://github.com/pesinsean/school-microgrid).** What it costs to keep a primary school powered through every outage: about $39,600 a year. Team project, modeled in HOMER Pro. [Interactive page](https://pesinsean.github.io/school-microgrid/)
+
+**[Old Line Solar](https://github.com/pesinsean/old-line-solar).** A 30-year cash flow model comparing two solar sites in Maryland, matched to the Excel models from a team course project. [Interactive page](https://pesinsean.github.io/old-line-solar/)
+
+**[Soybean yield test](https://github.com/pesinsean/soybean-yield-test).** A machine learning model that looks good on random test data, then does no better than a simple average on a year it has not seen. [Interactive page](https://pesinsean.github.io/soybean-yield-test/)
+
+**[Compost rules in North Carolina](https://github.com/pesinsean/compost-rules-nc).** Works out whether a food composting site needs a state permit. [Interactive page](https://pesinsean.github.io/compost-rules-nc/)
+
+### Other work
+
 **Agrivoltaic repurposing of coal mines in India (Duke master's project, in progress).** I'm building an Excel financial model for Coal India Limited, which plans to close 147 mines. It compares the NPV, LCOE and payback of agrivoltaics with conventional closure.
+
 **Energy systems analysis and modeling.** Excel and Python models of large energy projects using LCOE, life-cycle assessment and NPV, plus Monte Carlo simulation and linear programming with shadow prices.
+
 **Earlier research.** A 30-page study of lithium-ion battery advances, and a venture assessment of a Duke plastic-degrading technology startup.
 
+I start new projects from my [energy project template](https://github.com/pesinsean/energy-project-template).
+
 ### Education
+
 **Duke University, Nicholas School of the Environment.** Master of Environmental Management candidate (May 2027), with concentrations in Business & Environment and Energy & Environment. Coursework includes Markets for Electric Power and Solar Project Development.
-**Hobart and William Smith Colleges.** BA, magna cum laude (2024), in Economics and Psychology, with a minor in Environmental Studies. I played NCAA tennis there.
+
+**Hobart and William Smith Colleges.** BA, magna cum laude (2024), in Economics and Psychological Science, with a minor in Environmental Studies. I played NCAA tennis there.
 
 ### Toolkit
+
 `Python` (Pandas, NumPy, Matplotlib, Pyomo) · `SQL` · `Excel` (Solver, VBA, UDFs) · `Jupyter` · `GitLab` · `Salesforce` · `Redash`
+
 Energy systems modeling · financial modeling · LP optimization · Monte Carlo · statistical analysis
 
 English and Russian (fluent), Spanish (intermediate)
