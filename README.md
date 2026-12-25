@@ -22,6 +22,8 @@ I work at the intersection of **wholesale power markets, demand response and ene
 
 **[Power plant costs](https://github.com/pesinsean/power-plant-costs).** Levelized cost of old coal, new gas, new wind and new solar, checked against figures EIA published. [Interactive page](https://pesinsean.github.io/power-plant-costs/)
 
+**[EV battery check](https://github.com/pesinsean/ev-battery-check).** My 2024 undergraduate paper on electric car batteries, checked against 2026 data. By 2025, battery packs cost 10% less than the forecast it cited, but it underrated cobalt-free batteries, now over half of those in new electric vehicles. [Interactive page](https://pesinsean.github.io/ev-battery-check/)
+
 **[Reactor license clock](https://github.com/pesinsean/reactor-license-clock).** 13 U.S. reactor licenses end by 2035. Owners have applied to renew six and plan to renew five more. [Interactive page](https://pesinsean.github.io/reactor-license-clock/)
 
 **[School microgrid](https://github.com/pesinsean/school-microgrid).** What it costs to keep a primary school powered through every outage: about $39,600 a year. Team project, modeled in HOMER Pro. [Interactive page](https://pesinsean.github.io/school-microgrid/)
@@ -40,7 +42,7 @@ I work at the intersection of **wholesale power markets, demand response and ene
 
 **Energy systems analysis and modeling.** Excel and Python models of large energy projects using LCOE, life-cycle assessment and NPV, plus Monte Carlo simulation and linear programming with shadow prices.
 
-**Earlier research.** A 30-page study of lithium-ion battery advances, and a venture assessment of a Duke plastic-degrading technology startup.
+**Earlier research.** A venture assessment of a Duke plastic-degrading technology startup.
 
 I start new projects from my [energy project template](https://github.com/pesinsean/energy-project-template).
 
