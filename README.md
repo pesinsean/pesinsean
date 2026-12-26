@@ -4,7 +4,7 @@ I work at the intersection of **wholesale power markets, demand response and ene
 
 ### Experience
 
-**Voltus, Dispatch Operations Intern (Jun–Aug 2026).** I ran 21 live demand response dispatches across 6 North American wholesale markets (SPP, NYISO, PJM, MISO, ERCOT, AESO), delivering a combined 2,524 MW of load reduction. I monitored DER performance in real time and diagnosed curtailment shortfalls. I also built two AI tools: one generates client briefings from CRM data, and one streamlined post-event diagnosis of 52 ISO-NE and NYISO dispatch cases.
+**Voltus, Dispatch Operations Intern (Jun–Aug 2026).** I coached customers through live demand response dispatches across 6 North American wholesale markets (SPP, NYISO, PJM, MISO, ERCOT, AESO), monitored DER performance in real time and diagnosed curtailment shortfalls. I also co-built 2 internal AI tools, for client briefings and post-event diagnosis.
 
 ### Projects
 
