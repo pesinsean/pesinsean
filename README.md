@@ -12,10 +12,6 @@ I work at the intersection of **wholesale power markets, demand response and ene
 
 **[Why PJM prices jumped in 2026](https://github.com/pesinsean/pjm-price-jump).** PJM's average power price rose 48% in the first nine months of 2026. Penalty prices tied to power line limits explain 36% of the jump, and fuel explains 23%. [Interactive page](https://pesinsean.github.io/pjm-price-jump/)
 
-**[Demand response and carbon](https://github.com/pesinsean/demand-response-carbon).** One megawatt called for 30 hours a year is worth about $122,000 in PJM's capacity market, but saves only as much carbon as taking four cars off the road. [Interactive page](https://pesinsean.github.io/demand-response-carbon/)
-
-**[Five peak hours](https://github.com/pesinsean/pjm-peaks).** When PJM's five peak hours fall, and what cutting load in them is worth: about $122,000 per MW for summer 2026. [Interactive page](https://pesinsean.github.io/pjm-peaks/)
-
 **[Gas plant risk](https://github.com/pesinsean/gas-plant-risk).** Gas and power prices rise and fall together. A risk model that misses that link makes a gas plant look 2.5 times as risky as 2015 to 2025 shows. [Interactive page](https://pesinsean.github.io/gas-plant-risk/)
 
 **[Solar at the peak hour](https://github.com/pesinsean/peak-solar).** West-facing panels make 24% less power over a year than south-facing ones, but 84% more between 5 and 6 pm in summer. [Interactive page](https://pesinsean.github.io/peak-solar/)
