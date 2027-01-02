@@ -4,6 +4,10 @@ I work at the intersection of **wholesale power markets, demand response and ene
 
 ### Experience
 
+**JLL, Student Consultant, Fuqua Client Consulting Practicum.** I'm advising JLL's Energy & Sustainability research team on how power availability is reshaping commercial real estate site selection.
+
+**Nicholas Institute for Energy, Environment & Sustainability, Duke University, Research Assistant.** I research how utilities and policymakers can meet rising power demand through solar and load flexibility, and contribute to reports and policy briefs the Institute publishes.
+
 **Voltus, Dispatch Operations Intern (Jun–Aug 2026).** I coached customers through live demand response dispatches across 6 North American wholesale markets (SPP, NYISO, PJM, MISO, ERCOT, AESO), monitored DER performance in real time and diagnosed curtailment shortfalls. I also co-built 2 internal AI tools, for client briefings and post-event diagnosis.
 
 ### Projects
@@ -50,9 +54,9 @@ I start new projects from my [energy project template](https://github.com/pesins
 
 ### Toolkit
 
-`Python` (Pandas, NumPy, Matplotlib, Pyomo) · `SQL` · `Excel` (Solver, VBA, UDFs) · `Jupyter` · `GitLab` · `Salesforce` · `Redash`
+`Python` (Pandas, NumPy, Matplotlib, Pyomo, scikit-learn, XGBoost) · `SQL` · `Excel` (Solver, VBA, UDFs) · `HOMER Pro` · `Jupyter` · `GitHub` · `GitLab` · `Salesforce` · `Redash` · `Claude`
 
-Energy systems modeling · financial modeling · LP optimization · Monte Carlo · statistical analysis
+Energy systems modeling · financial modeling · LP optimization · Monte Carlo · life-cycle assessment · machine learning · statistical analysis
 
 English and Russian (fluent), Spanish (intermediate)
 
